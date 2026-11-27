@@ -1,4 +1,10 @@
 # Apache Airflow + Apache Spark Lab
+
+> ⚠️ **Repositório arquivado (novembro/2026).** Este laboratório usa Airflow 3.2, AWS Cloud9 (que não está mais disponível para novas contas AWS) e pede ao aluno que monte o ambiente com Docker Compose.<br>
+> Ele foi substituído por dois laboratórios, com ambiente pronto em uma EC2 criada pelo AWS CloudShell:<br>
+> • **Uso do Airflow** (DAGs, agendamento, backfill, sensores, Assets, integração com Spark): **[infobarbosa/airflow-orchestration-demo](https://github.com/infobarbosa/airflow-orchestration-demo)**<br>
+> • **Administração do Airflow em cluster** (CeleryExecutor, filas, concorrência, alta disponibilidade, falhas, e o `docker-compose` de produção): **[infobarbosa/airflow-cluster-administration](https://github.com/infobarbosa/airflow-cluster-administration)**
+
 Author: Prof. Barbosa<br>
 Contact: infobarbosa@gmail.com<br>
 Github: [infobarbosa](https://github.com/infobarbosa)
